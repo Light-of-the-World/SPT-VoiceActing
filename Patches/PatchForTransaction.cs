@@ -28,8 +28,8 @@ namespace VoiceActing.Patches
                 bool canRun = VoiceActingManager.EnsureConnections(out canRun);
                 if (canRun)
                 {
-                    if (__instance.ETradeMode_0 == ETradeMode.Purchase) { VoiceActingManager.PlayBuySound(); Plugin.Log.LogInfo("Purchase was just made"); }//DON'T FORGET TO CHANGE THIS ONCE YOU GET THE TRADER FIGURED OUT
-                    else if (__instance.ETradeMode_0 == ETradeMode.Sale) { VoiceActingManager.PlaySellSound(); Plugin.Log.LogInfo("Sale was just made"); } //DON'T FORGET TO CHANGE THIS ONCE YOU GET THE TRADER FIGURED OUT
+                    if (__instance.ETradeMode_0 == ETradeMode.Purchase) { VoiceActingManager.PlayBuySound(); Plugin.Log.LogInfo("Purchase was just made"); }
+                    else if (__instance.ETradeMode_0 == ETradeMode.Sale) { VoiceActingManager.PlaySellSound(); Plugin.Log.LogInfo("Sale was just made"); }
                     else Plugin.Log.LogWarning("Transaction is neither a buy nor a sell. Your code is wrong.");
                 }
             }

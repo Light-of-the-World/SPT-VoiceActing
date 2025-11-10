@@ -12,7 +12,7 @@ using VoiceActing.Patches;
 
 namespace VoiceActing
 {
-    [BepInPlugin("Light.VoiceActingMod", "VoiceActingMod", "1.0.0")]
+    [BepInPlugin("Light.VoiceActingMod", "VoiceActingMod", "2.0.0")]
     public class Plugin : BaseUnityPlugin
     {
         public static ManualLogSource Log;

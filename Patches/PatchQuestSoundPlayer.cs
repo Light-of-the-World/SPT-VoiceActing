@@ -16,11 +16,11 @@ namespace VoiceActing.Patches
     {
         protected override MethodBase GetTargetMethod()
         {
-            return AccessTools.Method(typeof(GClass3700), nameof(GClass3700.TryNotifyConditionalStatusChanged));
+            return AccessTools.Method(typeof(GClass4005), nameof(GClass4005.TryNotifyConditionalStatusChanged));
         }
 
     [PatchPostfix]
-        private static void Postfix(GClass3700 __instance, QuestClass quest)
+        private static void Postfix(GClass4005 __instance, QuestClass quest)
         {
             if (Plugin.areQuestVoicesOn == true)
             {
